@@ -1513,7 +1513,7 @@
    "category": "A股",
    "nav": 1.038,
    "nav_date": "2026-12-03",
-   "sgzt": "暂停申购",
+   "sgzt": "开放申购",
    "shzt": "暂停赎回",
    "shares": 128413700.00000001,
    "shares_date": "2026-12-03",
@@ -5552,7 +5552,7 @@
    "category": "A股"
   }
  },
- "updated_ts": 1796391740,
+ "updated_ts": 1796399584,
  "updated": "2026-12-04",
  "group_betas": {
   "holdings": 0.9999,
