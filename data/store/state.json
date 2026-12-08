@@ -401,7 +401,7 @@
    "max_amt": 2.0,
    "limit_chg_pct": 0.0,
    "est_source": "anchor",
-   "est_nav_raw": 2.1414,
+   "est_nav_raw": 2.1895,
    "beta": 0.9993
   },
   "160421": {
@@ -949,7 +949,7 @@
    "max_amt": 5.0,
    "limit_chg_pct": 0.0,
    "est_source": "anchor",
-   "est_nav_raw": 1.6032,
+   "est_nav_raw": 1.663,
    "beta": 1.0025
   },
   "160722": {
@@ -979,7 +979,7 @@
    "max_amt": 5.0,
    "limit_chg_pct": 0.0,
    "est_source": "anchor",
-   "est_nav_raw": 2.2255,
+   "est_nav_raw": 2.2161,
    "beta": 0.9957
   },
   "160726": {
@@ -1505,7 +1505,7 @@
    "max_amt": 10.0,
    "limit_chg_pct": 0.0,
    "est_source": "anchor",
-   "est_nav_raw": 1.3376,
+   "est_nav_raw": 1.3877,
    "beta": 1.0026
   },
   "161117": {
@@ -1677,7 +1677,7 @@
    "max_amt": 10.0,
    "limit_chg_pct": 0.0,
    "est_source": "anchor",
-   "est_nav_raw": 1.8589,
+   "est_nav_raw": 1.8467,
    "beta": 0.9981
   },
   "161130": {
@@ -1821,7 +1821,7 @@
    "max_amt": 100.0,
    "limit_chg_pct": 0.0,
    "est_source": "anchor",
-   "est_nav_raw": 1.1877,
+   "est_nav_raw": 1.2167,
    "beta": 0.9958
   },
   "161227": {
@@ -2175,7 +2175,7 @@
    "shares_date": "2026-12-07",
    "share_chg_pct": -0.061104006983315085,
    "est_source": "anchor",
-   "est_nav_raw": 1.0364,
+   "est_nav_raw": 1.0419,
    "beta": 0.9973
   },
   "161816": {
@@ -2411,7 +2411,7 @@
    "max_amt": 10.0,
    "limit_chg_pct": 0.0,
    "est_source": "anchor",
-   "est_nav_raw": 0.8886,
+   "est_nav_raw": 0.9005,
    "beta": 0.9964
   },
   "162412": {
@@ -2563,7 +2563,7 @@
    "max_amt": 10.0,
    "limit_chg_pct": 0.0,
    "est_source": "anchor",
-   "est_nav_raw": 2.9071,
+   "est_nav_raw": 2.9562,
    "beta": 0.9963
   },
   "162720": {
@@ -2743,7 +2743,7 @@
    "max_amt": 500.0,
    "limit_chg_pct": 0.0,
    "est_source": "anchor",
-   "est_nav_raw": 1.3537,
+   "est_nav_raw": 1.3777,
    "beta": 0.9972
   },
   "163302": {
@@ -3057,7 +3057,7 @@
    "max_amt": 100.0,
    "limit_chg_pct": 0.0,
    "est_source": "anchor",
-   "est_nav_raw": 1.3944,
+   "est_nav_raw": 1.4508,
    "beta": 1.0002
   },
   "164703": {
@@ -4058,7 +4058,7 @@
    "share_chg_pct": 0.0,
    "max_amt": 0.0,
    "est_source": "anchor",
-   "est_nav_raw": 1.9614,
+   "est_nav_raw": 1.954,
    "beta": 0.9957
   },
   "501019": {
@@ -5552,7 +5552,7 @@
    "category": "A股"
   }
  },
- "updated_ts": 1796701759,
+ "updated_ts": 1796730423,
  "updated": "2026-12-08",
  "group_betas": {
   "holdings": 0.9999,
