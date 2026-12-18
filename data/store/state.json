@@ -402,7 +402,7 @@
    "limit_chg_pct": 0.0,
    "est_source": "anchor",
    "est_nav_raw": 1.9905,
-   "beta": 0.9981
+   "beta": 0.9977
   },
   "160421": {
    "name": "华安智增LOF",
@@ -950,7 +950,7 @@
    "limit_chg_pct": 0.0,
    "est_source": "anchor",
    "est_nav_raw": 1.5871,
-   "beta": 1.0017
+   "beta": 1.0012
   },
   "160722": {
    "name": "嘉实惠泽LOF",
@@ -980,7 +980,7 @@
    "limit_chg_pct": 0.0,
    "est_source": "anchor",
    "est_nav_raw": 2.0926,
-   "beta": 0.9948
+   "beta": 0.9968
   },
   "160726": {
    "name": "嘉实瑞享定开",
@@ -1506,7 +1506,7 @@
    "limit_chg_pct": 0.0,
    "est_source": "anchor",
    "est_nav_raw": 1.3245,
-   "beta": 1.0014
+   "beta": 1.0011
   },
   "161117": {
    "name": "易基永旭添利定开",
@@ -1678,7 +1678,7 @@
    "limit_chg_pct": 0.0,
    "est_source": "anchor",
    "est_nav_raw": 1.7357,
-   "beta": 0.9964
+   "beta": 0.9985
   },
   "161130": {
    "name": "纳斯达克100LOF",
@@ -1822,7 +1822,7 @@
    "limit_chg_pct": 0.0,
    "est_source": "anchor",
    "est_nav_raw": 1.1405,
-   "beta": 0.9953
+   "beta": 0.9969
   },
   "161227": {
    "name": "国投深证100LOF",
@@ -2176,7 +2176,7 @@
    "share_chg_pct": 0.20124396925499513,
    "est_source": "anchor",
    "est_nav_raw": 0.9858,
-   "beta": 0.9966
+   "beta": 0.9972
   },
   "161816": {
    "name": "中证90LOF",
@@ -2412,7 +2412,7 @@
    "limit_chg_pct": 0.0,
    "est_source": "anchor",
    "est_nav_raw": 0.7941,
-   "beta": 0.9949
+   "beta": 0.9953
   },
   "162412": {
    "name": "医疗基金LOF",
@@ -2564,7 +2564,7 @@
    "limit_chg_pct": 0.0,
    "est_source": "anchor",
    "est_nav_raw": 2.6434,
-   "beta": 0.9945
+   "beta": 0.9951
   },
   "162720": {
    "name": "广发创业板定开",
@@ -2744,7 +2744,7 @@
    "limit_chg_pct": 0.0,
    "est_source": "anchor",
    "est_nav_raw": 1.2476,
-   "beta": 0.9961
+   "beta": 0.9966
   },
   "163302": {
    "name": "大摩资源LOF",
@@ -3058,7 +3058,7 @@
    "limit_chg_pct": 0.0,
    "est_source": "anchor",
    "est_nav_raw": 1.3843,
-   "beta": 0.9993
+   "beta": 0.9992
   },
   "164703": {
    "name": "汇添富纯债LOF",
@@ -4059,7 +4059,7 @@
    "max_amt": 0.0,
    "est_source": "anchor",
    "est_nav_raw": 1.8317,
-   "beta": 0.9944
+   "beta": 0.9964
   },
   "501019": {
    "name": "军工基金LOF",
@@ -5552,12 +5552,12 @@
    "category": "A股"
   }
  },
- "updated_ts": 1797621235,
+ "updated_ts": 1797621464,
  "updated": "2026-12-19",
  "group_betas": {
   "holdings": 0.9999,
   "none": 1.0,
-  "anchor": 0.997,
+  "anchor": 0.9977,
   "official": 1.0004
  }
 }
