@@ -402,7 +402,7 @@
    "limit_chg_pct": 0.0,
    "est_source": "anchor",
    "est_nav_raw": 1.9905,
-   "beta": 0.9977
+   "beta": 0.9999
   },
   "160421": {
    "name": "华安智增LOF",
@@ -950,7 +950,7 @@
    "limit_chg_pct": 0.0,
    "est_source": "anchor",
    "est_nav_raw": 1.5871,
-   "beta": 1.0012
+   "beta": 1.0013
   },
   "160722": {
    "name": "嘉实惠泽LOF",
@@ -980,7 +980,7 @@
    "limit_chg_pct": 0.0,
    "est_source": "anchor",
    "est_nav_raw": 2.0926,
-   "beta": 0.9968
+   "beta": 1.0007
   },
   "160726": {
    "name": "嘉实瑞享定开",
@@ -1678,7 +1678,7 @@
    "limit_chg_pct": 0.0,
    "est_source": "anchor",
    "est_nav_raw": 1.7357,
-   "beta": 0.9985
+   "beta": 1.0025
   },
   "161130": {
    "name": "纳斯达克100LOF",
@@ -1822,7 +1822,7 @@
    "limit_chg_pct": 0.0,
    "est_source": "anchor",
    "est_nav_raw": 1.1405,
-   "beta": 0.9969
+   "beta": 0.9983
   },
   "161227": {
    "name": "国投深证100LOF",
@@ -2176,7 +2176,7 @@
    "share_chg_pct": 0.20124396925499513,
    "est_source": "anchor",
    "est_nav_raw": 0.9858,
-   "beta": 0.9972
+   "beta": 0.9991
   },
   "161816": {
    "name": "中证90LOF",
@@ -2412,7 +2412,7 @@
    "limit_chg_pct": 0.0,
    "est_source": "anchor",
    "est_nav_raw": 0.7941,
-   "beta": 0.9953
+   "beta": 0.9986
   },
   "162412": {
    "name": "医疗基金LOF",
@@ -2564,7 +2564,7 @@
    "limit_chg_pct": 0.0,
    "est_source": "anchor",
    "est_nav_raw": 2.6434,
-   "beta": 0.9951
+   "beta": 0.9989
   },
   "162720": {
    "name": "广发创业板定开",
@@ -2744,7 +2744,7 @@
    "limit_chg_pct": 0.0,
    "est_source": "anchor",
    "est_nav_raw": 1.2476,
-   "beta": 0.9966
+   "beta": 0.9998
   },
   "163302": {
    "name": "大摩资源LOF",
@@ -3058,7 +3058,7 @@
    "limit_chg_pct": 0.0,
    "est_source": "anchor",
    "est_nav_raw": 1.3843,
-   "beta": 0.9992
+   "beta": 0.9995
   },
   "164703": {
    "name": "汇添富纯债LOF",
@@ -4059,7 +4059,7 @@
    "max_amt": 0.0,
    "est_source": "anchor",
    "est_nav_raw": 1.8317,
-   "beta": 0.9964
+   "beta": 1.0009
   },
   "501019": {
    "name": "军工基金LOF",
@@ -5552,12 +5552,12 @@
    "category": "A股"
   }
  },
- "updated_ts": 1797891173,
+ "updated_ts": 1797891311,
  "updated": "2026-12-22",
  "group_betas": {
   "holdings": 0.9999,
   "none": 1.0,
-  "anchor": 0.9977,
+  "anchor": 1.0001,
   "official": 1.0004
  }
 }
