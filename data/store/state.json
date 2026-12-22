@@ -1822,7 +1822,7 @@
    "limit_chg_pct": 0.0,
    "est_source": "anchor",
    "est_nav_raw": 1.1379,
-   "beta": 0.9983
+   "beta": 0.9981
   },
   "161227": {
    "name": "国投深证100LOF",
@@ -2412,7 +2412,7 @@
    "limit_chg_pct": 0.0,
    "est_source": "anchor",
    "est_nav_raw": 0.8678,
-   "beta": 0.9986
+   "beta": 0.9957
   },
   "162412": {
    "name": "医疗基金LOF",
@@ -5552,12 +5552,12 @@
    "category": "A股"
   }
  },
- "updated_ts": 1797971443,
+ "updated_ts": 1797971657,
  "updated": "2026-12-23",
  "group_betas": {
   "holdings": 0.9999,
   "none": 1.0,
-  "anchor": 1.0001,
+  "anchor": 0.9998,
   "official": 1.0004
  }
 }
