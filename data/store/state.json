@@ -402,7 +402,7 @@
    "limit_chg_pct": 0.0,
    "est_source": "anchor",
    "est_nav_raw": 2.0292,
-   "beta": 0.9999
+   "beta": 0.9996
   },
   "160421": {
    "name": "华安智增LOF",
@@ -950,7 +950,7 @@
    "limit_chg_pct": 0.0,
    "est_source": "anchor",
    "est_nav_raw": 1.5918,
-   "beta": 1.0013
+   "beta": 1.0007
   },
   "160722": {
    "name": "嘉实惠泽LOF",
@@ -980,7 +980,7 @@
    "limit_chg_pct": 0.0,
    "est_source": "anchor",
    "est_nav_raw": 2.1026,
-   "beta": 1.0007
+   "beta": 1.0008
   },
   "160726": {
    "name": "嘉实瑞享定开",
@@ -1506,7 +1506,7 @@
    "limit_chg_pct": 0.0,
    "est_source": "anchor",
    "est_nav_raw": 1.3242,
-   "beta": 1.0011
+   "beta": 1.0006
   },
   "161117": {
    "name": "易基永旭添利定开",
@@ -1678,7 +1678,7 @@
    "limit_chg_pct": 0.0,
    "est_source": "anchor",
    "est_nav_raw": 1.7488,
-   "beta": 1.0025
+   "beta": 1.0026
   },
   "161130": {
    "name": "纳斯达克100LOF",
@@ -1822,7 +1822,7 @@
    "limit_chg_pct": 0.0,
    "est_source": "anchor",
    "est_nav_raw": 1.133,
-   "beta": 0.9981
+   "beta": 0.9972
   },
   "161227": {
    "name": "国投深证100LOF",
@@ -2176,7 +2176,7 @@
    "share_chg_pct": -0.08267834569129914,
    "est_source": "anchor",
    "est_nav_raw": 0.9898,
-   "beta": 0.9991
+   "beta": 0.9988
   },
   "161816": {
    "name": "中证90LOF",
@@ -2412,7 +2412,7 @@
    "limit_chg_pct": 0.0,
    "est_source": "anchor",
    "est_nav_raw": 0.8116,
-   "beta": 0.9957
+   "beta": 0.9954
   },
   "162412": {
    "name": "医疗基金LOF",
@@ -2744,7 +2744,7 @@
    "limit_chg_pct": 0.0,
    "est_source": "anchor",
    "est_nav_raw": 1.2733,
-   "beta": 0.9998
+   "beta": 0.9997
   },
   "163302": {
    "name": "大摩资源LOF",
@@ -3058,7 +3058,7 @@
    "limit_chg_pct": 0.0,
    "est_source": "anchor",
    "est_nav_raw": 1.3785,
-   "beta": 0.9995
+   "beta": 0.9991
   },
   "164703": {
    "name": "汇添富纯债LOF",
@@ -5552,12 +5552,12 @@
    "category": "A股"
   }
  },
- "updated_ts": 1798056562,
+ "updated_ts": 1798056792,
  "updated": "2026-12-24",
  "group_betas": {
   "holdings": 0.9999,
   "none": 1.0,
-  "anchor": 0.9998,
+  "anchor": 0.9996,
   "official": 1.0004
  }
 }
