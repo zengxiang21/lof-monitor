@@ -2176,7 +2176,7 @@
    "share_chg_pct": 0.0,
    "est_source": "anchor",
    "est_nav_raw": 1.0071,
-   "beta": 0.9992
+   "beta": 0.999
   },
   "161816": {
    "name": "中证90LOF",
@@ -2412,7 +2412,7 @@
    "limit_chg_pct": 0.0,
    "est_source": "anchor",
    "est_nav_raw": 0.8578,
-   "beta": 1.001
+   "beta": 1.0008
   },
   "162412": {
    "name": "医疗基金LOF",
@@ -5552,7 +5552,7 @@
    "category": "A股"
   }
  },
- "updated_ts": 1798579803,
+ "updated_ts": 1798580146,
  "updated": "2026-12-30",
  "group_betas": {
   "holdings": 0.9999,
