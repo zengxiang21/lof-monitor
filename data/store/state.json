@@ -1822,7 +1822,7 @@
    "limit_chg_pct": 0.0,
    "est_source": "anchor",
    "est_nav_raw": 1.1239,
-   "beta": 1.0004
+   "beta": 0.9999
   },
   "161227": {
    "name": "国投深证100LOF",
@@ -5552,7 +5552,7 @@
    "category": "A股"
   }
  },
- "updated_ts": 1798663930,
+ "updated_ts": 1798664054,
  "updated": "2026-12-31",
  "group_betas": {
   "holdings": 0.9999,
